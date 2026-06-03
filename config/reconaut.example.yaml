@@ -1,0 +1,46 @@
+# reconaut — example configuration override file.
+#
+# Pass it with:  reconaut scan example.com --config reconaut.example.yaml
+# Every key is optional; anything you omit falls back to the selected profile,
+# then to the built-in defaults. CLI flags still take precedence over this file.
+#
+# Note: `active` is intentionally NOT honoured here — active scanning is only
+# ever enabled with the --active CLI flag, so authorization stays an explicit act.
+
+# Pipeline phases to enable (subset of the full pipeline).
+# Valid values: passive_osint, dns, host_discovery, port_scan, tls,
+#               web_fingerprint, content_discovery, screenshot, vuln, reporting
+enabled_phases:
+  - passive_osint
+  - dns
+  - host_discovery
+  - tls
+  - web_fingerprint
+  - reporting
+
+# Opt-in to nuclei templates (only runs if the `vuln` phase is enabled and --active).
+enable_vuln: false
+
+# Concurrency and timeouts.
+concurrency: 10
+tool_timeout: 300      # seconds per external-tool invocation
+http_timeout: 10.0     # seconds per native HTTP request
+rate_limit: 0          # native HTTP requests/sec (0 = unlimited)
+
+# DNS resolvers used by native resolution.
+dns_resolvers:
+  - 1.1.1.1
+  - 8.8.8.8
+
+# Port selection for active scanning: "top-100", "top-1000", or an explicit list like "80,443,8080".
+ports: top-1000
+
+# Path to a wordlist for content discovery (defaults to a small bundled sample).
+# wordlist: /usr/share/seclists/Discovery/Web-Content/common.txt
+
+# Report formats and output directory.
+formats:
+  - json
+  - md
+  - html
+output_dir: output

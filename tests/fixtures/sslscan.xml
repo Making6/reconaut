@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document title="SSLScan Results" version="2.1.5">
+  <ssltest host="example.com" port="443">
+    <protocol type="ssl" version="2" enabled="0"/>
+    <protocol type="ssl" version="3" enabled="0"/>
+    <protocol type="tls" version="1.0" enabled="0"/>
+    <protocol type="tls" version="1.1" enabled="0"/>
+    <protocol type="tls" version="1.2" enabled="1"/>
+    <protocol type="tls" version="1.3" enabled="1"/>
+    <cipher status="preferred" sslversion="TLSv1.3" bits="256" cipher="TLS_AES_256_GCM_SHA384"/>
+    <cipher status="accepted" sslversion="TLSv1.2" bits="128" cipher="ECDHE-RSA-AES128-GCM-SHA256"/>
+    <certificates>
+      <certificate type="short">
+        <signature-algorithm>sha256WithRSAEncryption</signature-algorithm>
+        <subject>example.com</subject>
+        <issuer>DigiCert TLS RSA SHA256 2020 CA1</issuer>
+        <not-valid-before>Jan 13 00:00:00 2026 GMT</not-valid-before>
+        <not-valid-after>Mar 01 23:59:59 2026 GMT</not-valid-after>
+        <pk error="false" type="RSA" bits="2048"/>
+      </certificate>
+    </certificates>
+  </ssltest>
+</document>

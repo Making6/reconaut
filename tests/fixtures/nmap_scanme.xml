@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -oX - -Pn -sV scanme.nmap.org" version="7.94">
+  <host>
+    <status state="up" reason="user-set"/>
+    <address addr="45.33.32.156" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="scanme.nmap.org" type="user"/>
+      <hostname name="scanme.nmap.org" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="ssh" product="OpenSSH" version="6.6.1p1 Ubuntu 2ubuntu2.13" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="syn-ack"/>
+        <service name="http" product="Apache httpd" version="2.4.7" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="9929">
+        <state state="closed" reason="conn-refused"/>
+        <service name="nping-echo"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>

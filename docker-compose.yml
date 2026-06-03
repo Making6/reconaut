@@ -1,0 +1,16 @@
+# Convenience wrapper around the reconaut image.
+#
+#   docker compose build
+#   docker compose run --rm reconaut scan example.com
+#   docker compose run --rm reconaut scan example.com --active --yes -p full
+#
+# Reports land in ./output on the host.
+services:
+  reconaut:
+    build: .
+    image: reconaut:latest
+    volumes:
+      - ./output:/app/output
+    # Uncomment to pass API keys (Shodan, etc.) through to the container:
+    # environment:
+    #   - SHODAN_API_KEY=${SHODAN_API_KEY}

@@ -1,0 +1,13 @@
+# Normalise line endings: the repository stores text files with LF regardless of
+# the contributor's OS, so checkouts are consistent on Linux/macOS/Windows.
+* text=auto eol=lf
+
+# Shell scripts must keep LF.
+*.sh text eol=lf
+
+# Treat report/binary assets as binary (no EOL conversion).
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary

@@ -1,0 +1,674 @@
+{
+  "target": {
+    "raw": "scanme.nmap.org",
+    "type": "domain",
+    "host": "scanme.nmap.org",
+    "url": null
+  },
+  "profile": "full",
+  "active": true,
+  "started_at": "2026-06-03T14:49:47.581489Z",
+  "finished_at": "2026-06-03T14:50:12.493802Z",
+  "subdomains": {
+    "scanme.nmap.org": {
+      "name": "scanme.nmap.org",
+      "sources": [
+        "wayback-urls"
+      ],
+      "addresses": [
+        "45.33.32.156",
+        "2600:3c01::f03c:91ff:fe18:bb2f"
+      ],
+      "resolved": true
+    },
+    "nmap.scanme.nmap.org": {
+      "name": "nmap.scanme.nmap.org",
+      "sources": [
+        "wayback-urls"
+      ],
+      "addresses": [],
+      "resolved": false
+    }
+  },
+  "dns_records": [
+    {
+      "record_type": "A",
+      "value": "45.33.32.156"
+    },
+    {
+      "record_type": "AAAA",
+      "value": "2600:3c01::f03c:91ff:fe18:bb2f"
+    }
+  ],
+  "hosts": {
+    "45.33.32.156": {
+      "ip": "45.33.32.156",
+      "hostnames": [
+        "scanme.nmap.org"
+      ],
+      "ports": [
+        {
+          "number": 22,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "ssh",
+          "product": null,
+          "version": null,
+          "banner": null
+        },
+        {
+          "number": 80,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "http",
+          "product": null,
+          "version": null,
+          "banner": null
+        }
+      ],
+      "os": null,
+      "sources": [
+        "dns-resolve",
+        "tcp-scan"
+      ]
+    },
+    "2600:3c01::f03c:91ff:fe18:bb2f": {
+      "ip": "2600:3c01::f03c:91ff:fe18:bb2f",
+      "hostnames": [
+        "scanme.nmap.org"
+      ],
+      "ports": [
+        {
+          "number": 22,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "ssh",
+          "product": null,
+          "version": null,
+          "banner": null
+        },
+        {
+          "number": 80,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "http",
+          "product": null,
+          "version": null,
+          "banner": null
+        }
+      ],
+      "os": null,
+      "sources": [
+        "dns-resolve",
+        "tcp-scan"
+      ]
+    }
+  },
+  "web_assets": {
+    "http://scanme.nmap.org": {
+      "url": "http://scanme.nmap.org",
+      "status_code": 200,
+      "title": "Go ahead and ScanMe!",
+      "server": "Apache/2.4.7 (Ubuntu)",
+      "content_type": "text/html",
+      "ip": "2600:3c01::f03c:91ff:fe18:bb2f",
+      "technologies": [],
+      "headers": {
+        "date": "Wed, 03 Jun 2026 14:50:01 GMT",
+        "server": "Apache/2.4.7 (Ubuntu)",
+        "accept-ranges": "bytes",
+        "vary": "Accept-Encoding",
+        "content-encoding": "gzip",
+        "content-length": "2068",
+        "keep-alive": "timeout=5, max=100",
+        "connection": "Keep-Alive",
+        "content-type": "text/html"
+      },
+      "security_headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null
+      },
+      "waf": null,
+      "screenshot": null,
+      "sources": [
+        "http-probe"
+      ]
+    }
+  },
+  "urls": {
+    "http://scanme.nmap.org/shared/images/netsparker/detect_vulnerabilities.gif": {
+      "url": "http://scanme.nmap.org/shared/images/netsparker/detect_vulnerabilities.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-%D1%82%D0%B0%D0%BC%D0%B8,.%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8.Nmap.%D1%80%D0%B0%D0%BD%D0%B5%D0%B5.(%D1%80%D0%B8%D1%81..5.29": {
+      "url": "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-%D1%82%D0%B0%D0%BC%D0%B8,.%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8.Nmap.%D1%80%D0%B0%D0%BD%D0%B5%D0%B5.(%D1%80%D0%B8%D1%81..5.29",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/32%E2%97%8BNOT": {
+      "url": "http://scanme.nmap.org/32%E2%97%8BNOT",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/robots.txt": {
+      "url": "http://scanme.nmap.org:80/robots.txt",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/ga.js": {
+      "url": "http://scanme.nmap.org/shared/ga.js",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/%0A": {
+      "url": "http://scanme.nmap.org/%0A",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/main.html,c10": {
+      "url": "http://scanme.nmap.org/main.html,c10",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/p/Acunetix/acunetix-freexss-120x60.gif": {
+      "url": "http://scanme.nmap.org/shared/images/p/Acunetix/acunetix-freexss-120x60.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/http://blog.taddong.com/2011/10/hacking-vulnerable-web-applications.htmlhttp://www.irongeek.com/i.php?page=security/deliberately-insecure-web-applications-for-learning-web-app-securityhttp://www.vulnhub.comhttp://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/iiiisin2.mspx?mfr=truehttp://faculty.cs.tamu.edu/guofei/sec_conf_stat.htmhttp://icsd.i2r.a-star.edu.sg/staff/jianying/conference-ranking.htmlhttp://en.wikipedia.org/wiki/Uniform_Resource_Locatorhttps://i.stack.imgur.com/JiJKp.jpg": {
+      "url": "http://scanme.nmap.org/http://blog.taddong.com/2011/10/hacking-vulnerable-web-applications.htmlhttp://www.irongeek.com/i.php?page=security/deliberately-insecure-web-applications-for-learning-web-app-securityhttp://www.vulnhub.comhttp://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/iiiisin2.mspx?mfr=truehttp://faculty.cs.tamu.edu/guofei/sec_conf_stat.htmhttp://icsd.i2r.a-star.edu.sg/staff/jianying/conference-ranking.htmlhttp://en.wikipedia.org/wiki/Uniform_Resource_Locatorhttps://i.stack.imgur.com/JiJKp.jpg",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/nst-foot.css": {
+      "url": "http://scanme.nmap.org/shared/css/nst-foot.css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/netsparker/hack_website_first.jpg": {
+      "url": "http://scanme.nmap.org/shared/images/netsparker/hack_website_first.jpg",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/nst.css": {
+      "url": "http://scanme.nmap.org/shared/css/nst.css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/nsedoc": {
+      "url": "http://scanme.nmap.org:80/nsedoc",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/back.gif": {
+      "url": "http://scanme.nmap.org/icons/back.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/css/?C=M;O=A": {
+      "url": "http://scanme.nmap.org:80/shared/css/?C=M;O=A",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/index.html": {
+      "url": "http://scanme.nmap.org:80/index.html",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/site.css": {
+      "url": "http://scanme.nmap.org/site.css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/templates": {
+      "url": "http://scanme.nmap.org/shared/templates",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/favicon.ico": {
+      "url": "http://scanme.nmap.org/favicon.ico",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/PATH/TO/dirsearch.py": {
+      "url": "http://scanme.nmap.org/PATH/TO/dirsearch.py",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/tenable/insecure_sidebar_v2.gif": {
+      "url": "http://scanme.nmap.org/shared/images/tenable/insecure_sidebar_v2.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/": {
+      "url": "http://scanme.nmap.org/images/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/%22": {
+      "url": "http://scanme.nmap.org/%22",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/static/images/toolbar/transp-black-pixel.png": {
+      "url": "http://scanme.nmap.org/static/images/toolbar/transp-black-pixel.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/28": {
+      "url": "http://scanme.nmap.org/28",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/netsparker/scan4xsql.gif": {
+      "url": "http://scanme.nmap.org/shared/images/netsparker/scan4xsql.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-": {
+      "url": "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/css/?C=N;O=D": {
+      "url": "http://scanme.nmap.org:80/shared/css/?C=N;O=D",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/tiny-eyeicon.png": {
+      "url": "http://scanme.nmap.org/shared/images/tiny-eyeicon.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/": {
+      "url": "http://scanme.nmap.org:80/shared/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/p/gfi/LAN-May09-120x90.gif": {
+      "url": "http://scanme.nmap.org/shared/images/p/gfi/LAN-May09-120x90.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/test.txt": {
+      "url": "http://scanme.nmap.org:80/test.txt",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://nmap.scanme.nmap.org/": {
+      "url": "http://nmap.scanme.nmap.org/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/1": {
+      "url": "http://scanme.nmap.org/1",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/%20ip%20address": {
+      "url": "http://scanme.nmap.org:80/%20ip%20address",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/topleftcurve.gif": {
+      "url": "http://scanme.nmap.org/shared/images/topleftcurve.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/Nse": {
+      "url": "http://scanme.nmap.org:80/Nse",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/:22": {
+      "url": "http://scanme.nmap.org:80/:22",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/.svn/": {
+      "url": "http://scanme.nmap.org/.svn/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/%5Cn------------------------------%5Cn%5CnI": {
+      "url": "http://scanme.nmap.org/%5Cn------------------------------%5Cn%5CnI",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/24%E2%80%A2Scans": {
+      "url": "http://scanme.nmap.org/24%E2%80%A2Scans",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/[12:31:40]": {
+      "url": "http://scanme.nmap.org/images/[12:31:40]",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/nst.css?v=2": {
+      "url": "http://scanme.nmap.org/shared/css/nst.css?v=2",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/Acunetix/Acunetix-Keys-120x90.gif": {
+      "url": "http://scanme.nmap.org/shared/images/Acunetix/Acunetix-Keys-120x90.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/24This": {
+      "url": "http://scanme.nmap.org/24This",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/toolhead-bg.png": {
+      "url": "http://scanme.nmap.org/images/toolhead-bg.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9": {
+      "url": "http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/js/nst.js?v=2": {
+      "url": "http://scanme.nmap.org/shared/js/nst.js?v=2",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/24stealth": {
+      "url": "http://scanme.nmap.org/24stealth",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/&quot": {
+      "url": "http://scanme.nmap.org/&quot",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/js/nst.js": {
+      "url": "http://scanme.nmap.org/shared/js/nst.js",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/error": {
+      "url": "http://scanme.nmap.org/shared/error",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/asdasd": {
+      "url": "http://scanme.nmap.org:80/asdasd",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/sitelogo-2x.png": {
+      "url": "http://scanme.nmap.org/images/sitelogo-2x.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/24%E2%80%A2": {
+      "url": "http://scanme.nmap.org/24%E2%80%A2",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/%5Cn%5CnPlease": {
+      "url": "http://scanme.nmap.org/%5Cn%5CnPlease",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/images/Acunetix": {
+      "url": "http://scanme.nmap.org:80/shared/images/Acunetix",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/80": {
+      "url": "http://scanme.nmap.org:80/80",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/main.css": {
+      "url": "http://scanme.nmap.org/shared/css/main.css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/image2.gif": {
+      "url": "http://scanme.nmap.org/icons/image2.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/css": {
+      "url": "http://scanme.nmap.org:80/shared/css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/url;": {
+      "url": "http://scanme.nmap.org/url;",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/https://i.stack.imgur.com/7vJMu.pnghttps://i.stack.imgur.com/7vJMu.png": {
+      "url": "http://scanme.nmap.org/https://i.stack.imgur.com/7vJMu.pnghttps://i.stack.imgur.com/7vJMu.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/text.gif": {
+      "url": "http://scanme.nmap.org/icons/text.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/24": {
+      "url": "http://scanme.nmap.org:80/24",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/unknown.gif": {
+      "url": "http://scanme.nmap.org/icons/unknown.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/author/administrator/": {
+      "url": "http://scanme.nmap.org/author/administrator/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/nst-icons.svg": {
+      "url": "http://scanme.nmap.org/shared/images/nst-icons.svg",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/Task": {
+      "url": "http://scanme.nmap.org/shared/Task",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/error/includes": {
+      "url": "http://scanme.nmap.org/shared/error/includes",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/index": {
+      "url": "http://scanme.nmap.org:80/index",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/%22,": {
+      "url": "http://scanme.nmap.org/%22,",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/insecdb.css": {
+      "url": "http://scanme.nmap.org/shared/css/insecdb.css",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/css/?C=D;O=A": {
+      "url": "http://scanme.nmap.org:80/shared/css/?C=D;O=A",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/shared/css/?C=S;O=A": {
+      "url": "http://scanme.nmap.org:80/shared/css/?C=S;O=A",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/blank.gif": {
+      "url": "http://scanme.nmap.org/icons/blank.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/[12:31:40": {
+      "url": "http://scanme.nmap.org/images/[12:31:40",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/": {
+      "url": "http://scanme.nmap.org:80/",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/images/Acunetix/acx_Chess-WB.gif": {
+      "url": "http://scanme.nmap.org/shared/images/Acunetix/acx_Chess-WB.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org:80/images/sitelogo.png%3C/span%3E%3E": {
+      "url": "http://scanme.nmap.org:80/images/sitelogo.png%3C/span%3E%3E",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/shared/css/nst-foot.css?v=2": {
+      "url": "http://scanme.nmap.org/shared/css/nst-foot.css?v=2",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/icons/folder.gif": {
+      "url": "http://scanme.nmap.org/icons/folder.gif",
+      "status_code": null,
+      "source": "wayback-urls"
+    },
+    "http://scanme.nmap.org/images/sitelogo.png": {
+      "url": "http://scanme.nmap.org/images/sitelogo.png",
+      "status_code": null,
+      "source": "wayback-urls"
+    }
+  },
+  "tls": [],
+  "emails": {},
+  "findings": [
+    {
+      "title": "Missing HTTP security headers",
+      "severity": "low",
+      "description": "Missing: strict-transport-security, content-security-policy, x-frame-options, x-content-type-options, referrer-policy, permissions-policy",
+      "evidence": null,
+      "location": "http://scanme.nmap.org",
+      "module": "security-headers",
+      "references": []
+    }
+  ],
+  "module_runs": [
+    {
+      "module": "crtsh-subdomains",
+      "phase": "passive_osint",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:47.750669Z",
+      "finished_at": "2026-06-03T14:49:48.030528Z",
+      "duration_s": 0.279859,
+      "items_found": 0,
+      "detail": null
+    },
+    {
+      "module": "rdap-whois",
+      "phase": "passive_osint",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:47.786930Z",
+      "finished_at": "2026-06-03T14:49:48.574471Z",
+      "duration_s": 0.787541,
+      "items_found": 0,
+      "detail": null
+    },
+    {
+      "module": "wayback-urls",
+      "phase": "passive_osint",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:47.788927Z",
+      "finished_at": "2026-06-03T14:49:58.125674Z",
+      "duration_s": 10.336747,
+      "items_found": 83,
+      "detail": null
+    },
+    {
+      "module": "dns-resolve",
+      "phase": "dns",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:58.130679Z",
+      "finished_at": "2026-06-03T14:49:58.847271Z",
+      "duration_s": 0.716592,
+      "items_found": 2,
+      "detail": null
+    },
+    {
+      "module": "dns-records",
+      "phase": "dns",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:58.127679Z",
+      "finished_at": "2026-06-03T14:49:58.961551Z",
+      "duration_s": 0.833872,
+      "items_found": 2,
+      "detail": null
+    },
+    {
+      "module": "http-probe",
+      "phase": "host_discovery",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:49:58.962550Z",
+      "finished_at": "2026-06-03T14:50:02.570740Z",
+      "duration_s": 3.60819,
+      "items_found": 1,
+      "detail": null
+    },
+    {
+      "module": "tcp-scan",
+      "phase": "port_scan",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:50:02.571739Z",
+      "finished_at": "2026-06-03T14:50:06.638303Z",
+      "duration_s": 4.066564,
+      "items_found": 4,
+      "detail": null
+    },
+    {
+      "module": "tls-inspect",
+      "phase": "tls",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:50:06.639302Z",
+      "finished_at": "2026-06-03T14:50:12.492802Z",
+      "duration_s": 5.8535,
+      "items_found": 0,
+      "detail": null
+    },
+    {
+      "module": "security-headers",
+      "phase": "web_fingerprint",
+      "tool": null,
+      "status": "ok",
+      "started_at": "2026-06-03T14:50:12.493802Z",
+      "finished_at": "2026-06-03T14:50:12.493802Z",
+      "duration_s": 0.0,
+      "items_found": 1,
+      "detail": null
+    }
+  ],
+  "registration": {}
+}

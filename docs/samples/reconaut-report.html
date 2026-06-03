@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>reconaut · scanme.nmap.org</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.5}
+a{color:#38bdf8;text-decoration:none}a:hover{text-decoration:underline}
+code,.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.9em}
+header{background:linear-gradient(135deg,#0ea5e9 0%,#1e3a8a 100%);padding:28px 32px;color:#fff}
+header h1{margin:0 0 6px;font-size:1.6rem;letter-spacing:.5px}
+header .meta{opacity:.92;font-size:.9rem}
+header .meta span{margin-right:16px;white-space:nowrap}
+.badge-mode{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.2);font-size:.8rem}
+main{max-width:1100px;margin:0 auto;padding:24px 32px}
+section{margin:28px 0}
+section h2{font-size:1.1rem;border-left:3px solid #38bdf8;padding-left:10px;margin-bottom:14px}
+section h3{font-size:.95rem;margin:18px 0 8px}
+.stats{display:flex;flex-wrap:wrap;gap:14px}
+.stat{background:#1e293b;border:1px solid #334155;border-radius:10px;padding:14px 18px;min-width:120px;flex:1}
+.stat .n{font-size:1.8rem;font-weight:700;color:#38bdf8}
+.stat .l{font-size:.78rem;text-transform:uppercase;letter-spacing:.5px;opacity:.7}
+table{width:100%;border-collapse:collapse;font-size:.9rem;background:#1e293b;border-radius:10px;overflow:hidden;margin-bottom:8px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #334155;vertical-align:top}
+th{background:#334155;font-weight:600}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;color:#fff;font-size:.74rem;font-weight:700}
+.muted{opacity:.62}
+ul.cols{columns:3;list-style:none;padding:0;margin:0}
+ul.cols li{padding:2px 0;break-inside:avoid}
+footer{max-width:1100px;margin:0 auto;padding:18px 32px 40px;font-size:.8rem;opacity:.6;border-top:1px solid #334155}
+.empty{opacity:.6;font-style:italic}
+@media(max-width:680px){ul.cols{columns:1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>reconaut · scanme.nmap.org</h1>
+  <div class="meta">
+    <span>target <code>scanme.nmap.org</code></span>
+    <span>profile <b>full</b></span>
+    <span class="badge-mode">active</span>
+    <span>2026-06-03 14:49 UTC</span>
+    <span>24.9s</span>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="stats">
+      <div class="stat"><div class="n">2</div><div class="l">Subdomains</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Hosts</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Open ports</div></div>
+      <div class="stat"><div class="n">1</div><div class="l">Web assets</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">TLS endpoints</div></div>
+      <div class="stat"><div class="n">83</div><div class="l">URLs</div></div>
+      <div class="stat"><div class="n">1</div><div class="l">Findings</div></div>
+    </div>
+  </section>
+
+  
+  <section>
+    <h2>Findings</h2>
+    <table>
+      <tr><th>Severity</th><th>Title</th><th>Location</th><th>Module</th></tr>
+      
+      <tr>
+        <td><span class="pill" style="background:#2563eb">LOW</span></td>
+        <td>Missing HTTP security headers<div class="muted">Missing: strict-transport-security, content-security-policy, x-frame-options, x-content-type-options, referrer-policy, permissions-policy</div></td>
+        <td class="mono">http://scanme.nmap.org</td>
+        <td class="muted">security-headers</td>
+      </tr>
+      
+    </table>
+  </section>
+  
+
+  
+
+  
+  <section>
+    <h2>Subdomains <span class="muted">(2)</span></h2>
+    <ul class="cols">
+      
+      <li class="mono">nmap.scanme.nmap.org</li>
+      
+      <li class="mono">scanme.nmap.org <span class="muted">&rarr; 2600:3c01::f03c:91ff:fe18:bb2f, 45.33.32.156</span></li>
+      
+    </ul>
+  </section>
+  
+
+  
+  <section>
+    <h2>Hosts &amp; open ports</h2>
+    
+      <h3 class="mono">2600:3c01::f03c:91ff:fe18:bb2f <span class="muted">scanme.nmap.org</span></h3>
+      
+      <table>
+        <tr><th>Port</th><th>Proto</th><th>Service</th><th>Product</th><th>Version</th></tr>
+        
+        <tr><td>22</td><td>tcp</td><td>ssh</td><td></td><td></td></tr>
+        
+        <tr><td>80</td><td>tcp</td><td>http</td><td></td><td></td></tr>
+        
+      </table>
+      
+    
+      <h3 class="mono">45.33.32.156 <span class="muted">scanme.nmap.org</span></h3>
+      
+      <table>
+        <tr><th>Port</th><th>Proto</th><th>Service</th><th>Product</th><th>Version</th></tr>
+        
+        <tr><td>22</td><td>tcp</td><td>ssh</td><td></td><td></td></tr>
+        
+        <tr><td>80</td><td>tcp</td><td>http</td><td></td><td></td></tr>
+        
+      </table>
+      
+    
+  </section>
+  
+
+  
+  <section>
+    <h2>Web assets</h2>
+    <table>
+      <tr><th>URL</th><th>Status</th><th>Title</th><th>Server</th><th>Tech</th></tr>
+      
+      <tr>
+        <td><a href="http://scanme.nmap.org" rel="noreferrer">http://scanme.nmap.org</a></td>
+        <td>200</td>
+        <td>Go ahead and ScanMe!</td>
+        <td>Apache/2.4.7 (Ubuntu)</td>
+        <td class="muted"></td>
+      </tr>
+      
+    </table>
+  </section>
+  
+
+  
+
+  
+  <section>
+    <h2>DNS records</h2>
+    <table>
+      <tr><th style="width:100px">Type</th><th>Value</th></tr>
+      
+      <tr><td>A</td><td class="mono">45.33.32.156</td></tr>
+      
+      <tr><td>AAAA</td><td class="mono">2600:3c01::f03c:91ff:fe18:bb2f</td></tr>
+      
+    </table>
+  </section>
+  
+
+  
+  <section>
+    <h2>URLs <span class="muted">(showing 83 of 83)</span></h2>
+    <ul class="cols">
+      <li class="mono"><a href="http://scanme.nmap.org/shared/images/netsparker/detect_vulnerabilities.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/netsparker/detect_vulnerabilities.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-%D1%82%D0%B0%D0%BC%D0%B8,.%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8.Nmap.%D1%80%D0%B0%D0%BD%D0%B5%D0%B5.(%D1%80%D0%B8%D1%81..5.29" rel="noreferrer">http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-%D1%82%D0%B0%D0%BC%D0%B8,.%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8.Nmap.%D1%80%D0%B0%D0%BD%D0%B5%D0%B5.(%D1%80%D0%B8%D1%81..5.29</a></li><li class="mono"><a href="http://scanme.nmap.org/32%E2%97%8BNOT" rel="noreferrer">http://scanme.nmap.org/32%E2%97%8BNOT</a></li><li class="mono"><a href="http://scanme.nmap.org:80/robots.txt" rel="noreferrer">http://scanme.nmap.org:80/robots.txt</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/ga.js" rel="noreferrer">http://scanme.nmap.org/shared/ga.js</a></li><li class="mono"><a href="http://scanme.nmap.org/%0A" rel="noreferrer">http://scanme.nmap.org/%0A</a></li><li class="mono"><a href="http://scanme.nmap.org/main.html,c10" rel="noreferrer">http://scanme.nmap.org/main.html,c10</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/p/Acunetix/acunetix-freexss-120x60.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/p/Acunetix/acunetix-freexss-120x60.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/http://blog.taddong.com/2011/10/hacking-vulnerable-web-applications.htmlhttp://www.irongeek.com/i.php?page=security/deliberately-insecure-web-applications-for-learning-web-app-securityhttp://www.vulnhub.comhttp://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/iiiisin2.mspx?mfr=truehttp://faculty.cs.tamu.edu/guofei/sec_conf_stat.htmhttp://icsd.i2r.a-star.edu.sg/staff/jianying/conference-ranking.htmlhttp://en.wikipedia.org/wiki/Uniform_Resource_Locatorhttps://i.stack.imgur.com/JiJKp.jpg" rel="noreferrer">http://scanme.nmap.org/http://blog.taddong.com/2011/10/hacking-vulnerable-web-applications.htmlhttp://www.irongeek.com/i.php?page=security/deliberately-insecure-web-applications-for-learning-web-app-securityhttp://www.vulnhub.comhttp://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/iiiisin2.mspx?mfr=truehttp://faculty.cs.tamu.edu/guofei/sec_conf_stat.htmhttp://icsd.i2r.a-star.edu.sg/staff/jianying/conference-ranking.htmlhttp://en.wikipedia.org/wiki/Uniform_Resource_Locatorhttps://i.stack.imgur.com/JiJKp.jpg</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/nst-foot.css" rel="noreferrer">http://scanme.nmap.org/shared/css/nst-foot.css</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/netsparker/hack_website_first.jpg" rel="noreferrer">http://scanme.nmap.org/shared/images/netsparker/hack_website_first.jpg</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/nst.css" rel="noreferrer">http://scanme.nmap.org/shared/css/nst.css</a></li><li class="mono"><a href="http://scanme.nmap.org:80/nsedoc" rel="noreferrer">http://scanme.nmap.org:80/nsedoc</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/back.gif" rel="noreferrer">http://scanme.nmap.org/icons/back.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/css/?C=M;O=A" rel="noreferrer">http://scanme.nmap.org:80/shared/css/?C=M;O=A</a></li><li class="mono"><a href="http://scanme.nmap.org:80/index.html" rel="noreferrer">http://scanme.nmap.org:80/index.html</a></li><li class="mono"><a href="http://scanme.nmap.org/site.css" rel="noreferrer">http://scanme.nmap.org/site.css</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/templates" rel="noreferrer">http://scanme.nmap.org/shared/templates</a></li><li class="mono"><a href="http://scanme.nmap.org/favicon.ico" rel="noreferrer">http://scanme.nmap.org/favicon.ico</a></li><li class="mono"><a href="http://scanme.nmap.org/PATH/TO/dirsearch.py" rel="noreferrer">http://scanme.nmap.org/PATH/TO/dirsearch.py</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/tenable/insecure_sidebar_v2.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/tenable/insecure_sidebar_v2.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/images/" rel="noreferrer">http://scanme.nmap.org/images/</a></li><li class="mono"><a href="http://scanme.nmap.org/%22" rel="noreferrer">http://scanme.nmap.org/%22</a></li><li class="mono"><a href="http://scanme.nmap.org/static/images/toolbar/transp-black-pixel.png" rel="noreferrer">http://scanme.nmap.org/static/images/toolbar/transp-black-pixel.png</a></li><li class="mono"><a href="http://scanme.nmap.org/28" rel="noreferrer">http://scanme.nmap.org/28</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/netsparker/scan4xsql.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/netsparker/scan4xsql.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-" rel="noreferrer">http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9.%D0%B2.%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5.%C2%AB%D0%A1%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.Nmap%C2%BB..%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B.%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%D1%81.%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0-</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/css/?C=N;O=D" rel="noreferrer">http://scanme.nmap.org:80/shared/css/?C=N;O=D</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/tiny-eyeicon.png" rel="noreferrer">http://scanme.nmap.org/shared/images/tiny-eyeicon.png</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/" rel="noreferrer">http://scanme.nmap.org:80/shared/</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/p/gfi/LAN-May09-120x90.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/p/gfi/LAN-May09-120x90.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/test.txt" rel="noreferrer">http://scanme.nmap.org:80/test.txt</a></li><li class="mono"><a href="http://nmap.scanme.nmap.org/" rel="noreferrer">http://nmap.scanme.nmap.org/</a></li><li class="mono"><a href="http://scanme.nmap.org/1" rel="noreferrer">http://scanme.nmap.org/1</a></li><li class="mono"><a href="http://scanme.nmap.org:80/%20ip%20address" rel="noreferrer">http://scanme.nmap.org:80/%20ip%20address</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/topleftcurve.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/topleftcurve.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/Nse" rel="noreferrer">http://scanme.nmap.org:80/Nse</a></li><li class="mono"><a href="http://scanme.nmap.org:80/:22" rel="noreferrer">http://scanme.nmap.org:80/:22</a></li><li class="mono"><a href="http://scanme.nmap.org/.svn/" rel="noreferrer">http://scanme.nmap.org/.svn/</a></li><li class="mono"><a href="http://scanme.nmap.org/%5Cn------------------------------%5Cn%5CnI" rel="noreferrer">http://scanme.nmap.org/%5Cn------------------------------%5Cn%5CnI</a></li><li class="mono"><a href="http://scanme.nmap.org/24%E2%80%A2Scans" rel="noreferrer">http://scanme.nmap.org/24%E2%80%A2Scans</a></li><li class="mono"><a href="http://scanme.nmap.org/images/[12:31:40]" rel="noreferrer">http://scanme.nmap.org/images/[12:31:40]</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/nst.css?v=2" rel="noreferrer">http://scanme.nmap.org/shared/css/nst.css?v=2</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/Acunetix/Acunetix-Keys-120x90.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/Acunetix/Acunetix-Keys-120x90.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/24This" rel="noreferrer">http://scanme.nmap.org/24This</a></li><li class="mono"><a href="http://scanme.nmap.org/images/toolhead-bg.png" rel="noreferrer">http://scanme.nmap.org/images/toolhead-bg.png</a></li><li class="mono"><a href="http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9" rel="noreferrer">http://scanme.nmap.org/,.%D1%83%D0%BF%D0%BE%D0%BC%D1%8F%D0%BD%D1%83%D1%82%D1%8B%D0%B9</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/js/nst.js?v=2" rel="noreferrer">http://scanme.nmap.org/shared/js/nst.js?v=2</a></li><li class="mono"><a href="http://scanme.nmap.org/24stealth" rel="noreferrer">http://scanme.nmap.org/24stealth</a></li><li class="mono"><a href="http://scanme.nmap.org/&amp;quot" rel="noreferrer">http://scanme.nmap.org/&amp;quot</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/js/nst.js" rel="noreferrer">http://scanme.nmap.org/shared/js/nst.js</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/error" rel="noreferrer">http://scanme.nmap.org/shared/error</a></li><li class="mono"><a href="http://scanme.nmap.org:80/asdasd" rel="noreferrer">http://scanme.nmap.org:80/asdasd</a></li><li class="mono"><a href="http://scanme.nmap.org/images/sitelogo-2x.png" rel="noreferrer">http://scanme.nmap.org/images/sitelogo-2x.png</a></li><li class="mono"><a href="http://scanme.nmap.org/24%E2%80%A2" rel="noreferrer">http://scanme.nmap.org/24%E2%80%A2</a></li><li class="mono"><a href="http://scanme.nmap.org/%5Cn%5CnPlease" rel="noreferrer">http://scanme.nmap.org/%5Cn%5CnPlease</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/images/Acunetix" rel="noreferrer">http://scanme.nmap.org:80/shared/images/Acunetix</a></li><li class="mono"><a href="http://scanme.nmap.org:80/80" rel="noreferrer">http://scanme.nmap.org:80/80</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/main.css" rel="noreferrer">http://scanme.nmap.org/shared/css/main.css</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/image2.gif" rel="noreferrer">http://scanme.nmap.org/icons/image2.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/css" rel="noreferrer">http://scanme.nmap.org:80/shared/css</a></li><li class="mono"><a href="http://scanme.nmap.org/url;" rel="noreferrer">http://scanme.nmap.org/url;</a></li><li class="mono"><a href="http://scanme.nmap.org/https://i.stack.imgur.com/7vJMu.pnghttps://i.stack.imgur.com/7vJMu.png" rel="noreferrer">http://scanme.nmap.org/https://i.stack.imgur.com/7vJMu.pnghttps://i.stack.imgur.com/7vJMu.png</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/text.gif" rel="noreferrer">http://scanme.nmap.org/icons/text.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/24" rel="noreferrer">http://scanme.nmap.org:80/24</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/unknown.gif" rel="noreferrer">http://scanme.nmap.org/icons/unknown.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/author/administrator/" rel="noreferrer">http://scanme.nmap.org/author/administrator/</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/nst-icons.svg" rel="noreferrer">http://scanme.nmap.org/shared/images/nst-icons.svg</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/Task" rel="noreferrer">http://scanme.nmap.org/shared/Task</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/error/includes" rel="noreferrer">http://scanme.nmap.org/shared/error/includes</a></li><li class="mono"><a href="http://scanme.nmap.org:80/index" rel="noreferrer">http://scanme.nmap.org:80/index</a></li><li class="mono"><a href="http://scanme.nmap.org/%22," rel="noreferrer">http://scanme.nmap.org/%22,</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/insecdb.css" rel="noreferrer">http://scanme.nmap.org/shared/css/insecdb.css</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/css/?C=D;O=A" rel="noreferrer">http://scanme.nmap.org:80/shared/css/?C=D;O=A</a></li><li class="mono"><a href="http://scanme.nmap.org:80/shared/css/?C=S;O=A" rel="noreferrer">http://scanme.nmap.org:80/shared/css/?C=S;O=A</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/blank.gif" rel="noreferrer">http://scanme.nmap.org/icons/blank.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/images/[12:31:40" rel="noreferrer">http://scanme.nmap.org/images/[12:31:40</a></li><li class="mono"><a href="http://scanme.nmap.org:80/" rel="noreferrer">http://scanme.nmap.org:80/</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/images/Acunetix/acx_Chess-WB.gif" rel="noreferrer">http://scanme.nmap.org/shared/images/Acunetix/acx_Chess-WB.gif</a></li><li class="mono"><a href="http://scanme.nmap.org:80/images/sitelogo.png%3C/span%3E%3E" rel="noreferrer">http://scanme.nmap.org:80/images/sitelogo.png%3C/span%3E%3E</a></li><li class="mono"><a href="http://scanme.nmap.org/shared/css/nst-foot.css?v=2" rel="noreferrer">http://scanme.nmap.org/shared/css/nst-foot.css?v=2</a></li><li class="mono"><a href="http://scanme.nmap.org/icons/folder.gif" rel="noreferrer">http://scanme.nmap.org/icons/folder.gif</a></li><li class="mono"><a href="http://scanme.nmap.org/images/sitelogo.png" rel="noreferrer">http://scanme.nmap.org/images/sitelogo.png</a></li>
+    </ul>
+  </section>
+  
+
+  <section>
+    <h2>Modules executed</h2>
+    <table>
+      <tr><th>Module</th><th>Phase</th><th>Status</th><th>Items</th><th>Duration</th></tr>
+      
+      <tr><td>crtsh-subdomains</td><td class="muted">passive_osint</td><td>ok</td><td>0</td><td>0.28s</td></tr>
+      
+      <tr><td>rdap-whois</td><td class="muted">passive_osint</td><td>ok</td><td>0</td><td>0.79s</td></tr>
+      
+      <tr><td>wayback-urls</td><td class="muted">passive_osint</td><td>ok</td><td>83</td><td>10.34s</td></tr>
+      
+      <tr><td>dns-resolve</td><td class="muted">dns</td><td>ok</td><td>2</td><td>0.72s</td></tr>
+      
+      <tr><td>dns-records</td><td class="muted">dns</td><td>ok</td><td>2</td><td>0.83s</td></tr>
+      
+      <tr><td>http-probe</td><td class="muted">host_discovery</td><td>ok</td><td>1</td><td>3.61s</td></tr>
+      
+      <tr><td>tcp-scan</td><td class="muted">port_scan</td><td>ok</td><td>4</td><td>4.07s</td></tr>
+      
+      <tr><td>tls-inspect</td><td class="muted">tls</td><td>ok</td><td>0</td><td>5.85s</td></tr>
+      
+      <tr><td>security-headers</td><td class="muted">web_fingerprint</td><td>ok</td><td>1</td><td>0.00s</td></tr>
+      
+    </table>
+  </section>
+</main>
+<footer>
+  Generated by <b>reconaut</b> v0.1.0 · 2026-06-03 14:50 UTC ·
+  For authorized security testing and educational use only.
+</footer>
+</body>
+</html>
